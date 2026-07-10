@@ -1,0 +1,126 @@
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.navLeft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.arrow {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.arrow:hover {
+    background: var(--surface-2);
+}
+
+.title {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.todayBtn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 12.5px;
+}
+
+.todayBtn:hover {
+    color: var(--text);
+    background: var(--surface-2);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.dow {
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-faint);
+    font-family: 'JetBrains Mono', monospace;
+    padding-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.cell {
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6px;
+    position: relative;
+    min-height: 56px;
+    cursor: pointer;
+}
+
+.cell.pad {
+    border: none;
+    background: transparent;
+    cursor: default;
+}
+
+.cell.today {
+    border-color: var(--text-faint);
+}
+
+.cell:not(.pad):hover {
+    background: var(--surface-2);
+}
+
+.daynum {
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--text-muted);
+}
+
+.cell.today .daynum {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.dots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+}
+
+.dotItem {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.pct {
+    position: absolute;
+    top: 6px;
+    right: 7px;
+    font-size: 9px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--text-faint);
+}

@@ -1,0 +1,97 @@
+.section {
+    margin-bottom: 34px;
+}
+
+.sectionTitle {
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.addCatBtn {
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+}
+
+.addCatBtn:hover {
+    background: var(--surface-2);
+}
+
+.empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-faint);
+    font-size: 13.5px;
+    border: 1px dashed var(--border);
+    border-radius: var(--radius-m);
+}
+
+.habitCard {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-m);
+    padding: 14px 16px;
+    margin-bottom: 8px;
+}
+
+.habitTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.habitTitle {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+}
+
+.habitName {
+    font-size: 14.5px;
+    font-weight: 500;
+}
+
+.iconBtn {
+    border: none;
+    background: transparent;
+    color: var(--text-faint);
+    font-size: 15px;
+    padding: 4px 6px;
+    border-radius: 6px;
+}
+
+.iconBtn:hover {
+    color: var(--text);
+    background: var(--surface-2);
+}
+
+.habitMeta {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+    font-size: 11.5px;
+    color: var(--text-faint);
+    font-family: 'JetBrains Mono', monospace;
+    flex-wrap: wrap;
+}
+
+.chip {
+    background: var(--surface-2);
+    border-radius: 999px;
+    padding: 2px 9px;
+    font-size: 10.5px;
+}

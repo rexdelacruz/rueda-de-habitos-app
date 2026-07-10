@@ -1,0 +1,13 @@
+{
+  "name": "Rueda de Hábitos",
+  "short_name": "Hábitos",
+  "description": "Tracker personal de hábitos y rueda de la vida",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16151A",
+  "theme_color": "#16151A",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
